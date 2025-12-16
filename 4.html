@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4. Etiquetas de Navegación y Enlaces</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Etiquetas de Navegación y Enlaces</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html" class="active">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+  <h2>4. Etiquetas de Navegación y Enlaces</h2>
+  <p>
+    Estas etiquetas configuran la conectividad y movilidad dentro de los sitios web, una parte esencial de la experiencia de usuario y la arquitectura de la información.
+  </p>
+
+  <h3>4.1 Enlaces y Navegación</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;a href="index.html" target="_blank"&gt;Enlace Externo&lt;/a&gt;</code></td>
+        <td><a href="https://www.example.com" target="_blank">Enlace externo</a></td>
+      </tr>
+      <tr>
+        <td><code>&lt;nav&gt;&lt;a href="#inicio"&gt;&lt;/a&gt;&lt;/nav&gt;</code></td>
+        <td>
+          <nav aria-label="Menú principal">
+            <a href="#inicio">Inicio</a> |
+            <a href="#servicios">Servicios</a> |
+            <a href="#contacto">Contacto</a>
+          </nav>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    La etiqueta <code>&lt;a&gt;</code> es la usada para enlaces internos y externos, admitiendo multitud de atributos para controlar su comportamiento: abrir en otra pestaña (<code>target="_blank"</code>), descargar archivos (<code>download</code>), indicar relación con el destino (<code>rel="noopener"</code>). 
+    <code>&lt;nav&gt;</code> delimita menús o conjuntos principales de navegación, optimizando tanto la usabilidad como la interpretación por tecnologías de asistencia.
+  </p>
+
+  <h3>4.2 Menús y Ancla</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;menu type="toolbar"&gt;&lt;li&gt;Opción&lt;/li&gt;&lt;/menu&gt;</code></td>
+        <td>
+          <menu type="toolbar">
+            <li>Opción 1</li>
+            <li>Opción 2</li>
+          </menu>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;menuitem label="Copiar" icon="icon.png"&gt;</code></td>
+        <td><small>(Experimental, no soportado en todos los navegadores)</small></td>
+      </tr>
+      <tr>
+        <td><code>&lt;dfn title="Cascading Style Sheets"&gt;CSS&lt;/dfn&gt;</code></td>
+        <td>El término <dfn title="Cascading Style Sheets">CSS</dfn> significa Hojas de Estilo en Cascada.</td>
+      </tr>
+      <tr>
+        <td><code>&lt;address&gt;Webmaster: contacto@ejemplo.com&lt;/address&gt;</code></td>
+        <td><address>Webmaster: contacto@ejemplo.com</address></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    El uso de <code>&lt;menu&gt;</code> es sobre todo experimental y se mantiene por cuestiones de compatibilidad. 
+    <code>&lt;dfn&gt;</code> y <code>&lt;address&gt;</code> añaden semántica, siendo el primero ideal para glosarios o definiciones técnicas, y el segundo para datos de contacto institucionales.
+  </p>
+</div>
+
+  <footer>
+    <nav>
+      |
+      <a href="3.html">Anterior</a>|
+      <a href="4.html">Inicio</a>|
+      <a href="5.html">Siguiente</a>|
+    </nav>
+    <p>© 2025 Manual HTML - Alejandro</p>
+  </footer>
+</body>
+</html>

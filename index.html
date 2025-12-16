@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estructura Básica del Documento HTML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Bienvenido a HTML</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html" class="active">1</a></li>       
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>1. Estructura Básica del Documento HTML</h2>
+    <p>
+      Las etiquetas de este grupo conforman la organización primaria de la página web y representan los cimientos sobre los cuales se añade el resto del contenido.
+    </p>
+
+    <h3>1.1 Etiquetas Principales de Estructura</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Sintaxis de Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>&lt;html&gt;</td>
+          <td>Envoltorio raíz del documento HTML</td>
+          <td>lang, xmlns</td>
+          <td>&lt;html lang="es"&gt; ... &lt;/html&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;head&gt;</td>
+          <td>Encabezado, incluye metadatos y referencias</td>
+          <td>(Ninguno relevante)</td>
+          <td>&lt;head&gt; ... &lt;/head&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;body&gt;</td>
+          <td>Contiene todo el contenido visible de la página</td>
+          <td>(Ninguno relevante)</td>
+          <td>&lt;body&gt; ... &lt;/body&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;title&gt;</td>
+          <td>Define el título de la pestaña del navegador</td>
+          <td>(Ninguno relevante)</td>
+          <td>&lt;title&gt;Mi sitio web&lt;/title&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;base&gt;</td>
+          <td>Define base/URL base para enlaces relativos</td>
+          <td>href, target</td>
+          <td>&lt;base href="https://ejemplo.com/"&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;meta&gt;</td>
+          <td>Metadatos, charset, viewport, autor, etc.</td>
+          <td>name, content, charset, http-equiv</td>
+          <td>&lt;meta charset="UTF-8"&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;link&gt;</td>
+          <td>Enlaza recursos externos (CSS, iconos, etc.)</td>
+          <td>rel, href, type, sizes</td>
+          <td>&lt;link rel="stylesheet" href="estilos.css"&gt;</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      El uso combinado de estas etiquetas permite establecer idiomas, asociar archivos externos como hojas de estilo, 
+      definir la codificación de caracteres e incorporar información SEO y de accesibilidad.
+    </p>
+    <p>
+      La cabecera (&lt;head&gt;) juega un papel fundamental para la interacción con robots, motores de búsqueda y dispositivos de asistencia.
+    </p>
+  </div>
+
+  <footer>
+    <nav>
+      |
+      <a href="index.html">Inicio</a>|
+      <a href="2.html">Siguiente</a>|
+    </nav>
+    <p>© 2025 Manual HTML - Alejandro</p>
+  </footer>
+</body>
+</html>

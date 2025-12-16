@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12. Interactividad y APIs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Interactividad y APIs</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html" class="active">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ <div class="container">
+  <h2>12. Interactividad y APIs</h2>
+  <p>
+    HTML ofrece etiquetas para detalles desplegables, resúmenes, y permite conexiones potentes con APIs del navegador.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;details&gt;&lt;summary&gt;Título&lt;/summary&gt;Más info&lt;/details&gt;</code></td>
+        <td>
+          <details>
+            <summary>Título</summary>
+            Más información desplegable al hacer clic.
+          </details>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;summary&gt;Ver más&lt;/summary&gt;</code></td>
+        <td>
+          <details>
+            <summary>Ver más</summary>
+            Contenido oculto que aparece al expandir.
+          </details>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;dialog open&gt;Mensaje&lt;/dialog&gt;</code></td>
+        <td>
+          <dialog open>
+            Este es un cuadro de diálogo nativo.
+          </dialog>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;data value="12345"&gt;Código&lt;/data&gt;</code></td>
+        <td>
+          <p>Identificador: <data value="12345">Código</data></p>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;output&gt;100&lt;/output&gt;</code></td>
+        <td>
+          <form oninput="res.value=parseInt(a.value)+parseInt(b.value)">
+            <input type="number" id="a" value="50"> +
+            <input type="number" id="b" value="50"> =
+            <output name="res">100</output>
+          </form>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;time datetime="2025-10-04T01:53Z"&gt;4 de octubre de 2025&lt;/time&gt;</code></td>
+        <td>
+          <p>Evento: <time datetime="2025-10-04T01:53Z">4 de octubre de 2025</time></p>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;mark&gt;Actualizado&lt;/mark&gt;</code></td>
+        <td>
+          <p>Estado: <mark>Actualizado</mark></p>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;progress value="65" max="100"&gt;&lt;/progress&gt;</code></td>
+        <td>
+          <progress value="65" max="100"></progress>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    Los elementos <code>&lt;details&gt;</code> y <code>&lt;summary&gt;</code>, junto a <code>&lt;dialog&gt;</code>, permiten experiencias interactivas sin JavaScript complejo, muy utilizados en FAQs, paneles de información y pop-ups nativos modernos. 
+    <code>&lt;data&gt;</code> y <code>&lt;time&gt;</code> aportan semántica adicional para valores y fechas. 
+    <code>&lt;output&gt;</code>, <code>&lt;mark&gt;</code> y <code>&lt;progress&gt;</code> enriquecen la interacción y la accesibilidad.
+  </p>
+</div>
+
+
+  <footer>
+    <nav>
+      |
+      <a href="11.html">Anterior</a>|
+      <a href="12.html">Inicio</a>|
+      <a href="13.html">Siguiente</a>|
+    </nav>
+    <p>© 2025 Manual HTML - Alejandro</p>
+  </footer>
+</body>
+</html>

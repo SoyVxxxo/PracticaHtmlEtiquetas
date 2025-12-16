@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>11. Etiquetas Semánticas Avanzadas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Etiquetas Semánticas Avanzadas</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html" class="active">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+  <h2>11. Etiquetas Semánticas Avanzadas</h2>
+  <p>
+    Gracias a HTML5 y su evolución, se introdujeron etiquetas que mejoran la definición lógica de cada parte del sitio, facilitando el desarrollo web accesible y bien estructurado.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;main&gt;Principal&lt;/main&gt;</code></td>
+        <td>
+          <main style="border:1px solid #034694; padding:8px;">
+            Contenido principal de la página
+          </main>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;header&gt;Cabecera&lt;/header&gt;</code></td>
+        <td>
+          <header style="background:#034694; color:white; padding:8px;">
+            Cabecera de la sección o documento
+          </header>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;footer&gt;Pie&lt;/footer&gt;</code></td>
+        <td>
+          <footer style="background:#001489; color:white; padding:8px;">
+            Pie de página © 2025
+          </footer>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;section&gt;Tema&lt;/section&gt;</code></td>
+        <td>
+          <section style="border:1px dashed #001489; padding:8px;">
+            <h2>Tema</h2>
+            <p>Contenido dentro de una sección temática.</p>
+          </section>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;article&gt;Artículo&lt;/article&gt;</code></td>
+        <td>
+          <article style="border:1px solid #CBB677; padding:8px;">
+            <h3>Artículo independiente</h3>
+            <p>Este bloque es autocontenible.</p>
+          </article>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;aside&gt;Lateral&lt;/aside&gt;</code></td>
+        <td>
+          <aside style="border:1px dotted #ccc; padding:8px;">
+            Contenido lateral o complementario (ejemplo: publicidad)
+          </aside>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;nav&gt;Menú&lt;/nav&gt;</code></td>
+        <td>
+          <nav style="background:#eee; padding:8px;">
+            <a href="#inicio">Inicio</a> |
+            <a href="#servicios">Servicios</a> |
+            <a href="#contacto">Contacto</a>
+          </nav>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;figure&gt;&lt;img ...&gt;&lt;/figure&gt;</code></td>
+        <td>
+          <figure style="border:1px solid #ccc; padding:8px;">
+            <img src="https://via.placeholder.com/150" alt="Ejemplo de figura">
+            <figcaption>Referencia</figcaption>
+          </figure>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;figcaption&gt;Referencia&lt;/figcaption&gt;</code></td>
+        <td>
+          <figcaption>Pie de foto o figura</figcaption>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    Estas etiquetas potencian el desarrollo semántico, limpio y <em>future-proof</em> conforme avanza la web y sus estándares de accesibilidad. 
+    <code>&lt;main&gt;</code> debe ser único por documento, <code>&lt;header&gt;</code> y <code>&lt;footer&gt;</code> delimitan cabecera y pie, 
+    <code>&lt;section&gt;</code> y <code>&lt;article&gt;</code> organizan contenido, <code>&lt;aside&gt;</code> añade información complementaria, 
+    y <code>&lt;figure&gt;</code> junto a <code>&lt;figcaption&gt;</code> estructuran ilustraciones con su referencia.
+  </p>
+</div>
+
+  <footer>
+    <nav>
+      |
+      <a href="10.html">Anterior</a>|
+      <a href="11.html">Inicio</a>|
+      <a href="12.html">Siguiente</a>|
+    </nav>
+    <p>© 2025 Manual HTML - Alejandro</p>
+  </footer>
+</body>
+</html>

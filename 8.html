@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8. Etiquetas para Tablas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Etiquetas para Tablas</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html" class="active">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+  <h2>8. Etiquetas para Tablas</h2>
+  <p>
+    Las tablas permiten la presentación estructurada y ordenada de datos, siendo esenciales en aplicaciones informativas, administrativas y de reporte.
+  </p>
+
+  <h3>8.1 Estructura para Datos Tabulares</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;table&gt;...&lt;/table&gt;</code></td>
+        <td>
+          <table border="1">
+            <tr><td>Ejemplo de tabla</td></tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;caption&gt;Listado de ventas&lt;/caption&gt;</code></td>
+        <td>
+          <table border="1">
+            <caption>Listado de ventas</caption>
+            <tr><td>Producto</td><td>Precio</td></tr>
+            <tr><td>Libro</td><td>$10</td></tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;thead&gt;&lt;tr&gt;...&lt;/tr&gt;&lt;/thead&gt;</code></td>
+        <td>
+          <table border="1">
+            <thead>
+              <tr><th>Nombre</th><th>Edad</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Ana</td><td>25</td></tr>
+              <tr><td>Juan</td><td>30</td></tr>
+            </tbody>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;tbody&gt;&lt;tr&gt;...&lt;/tr&gt;&lt;/tbody&gt;</code></td>
+        <td>
+          <table border="1">
+            <tbody>
+              <tr><td>Dato 1</td><td>Dato 2</td></tr>
+            </tbody>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;tfoot&gt;&lt;tr&gt;...&lt;/tr&gt;&lt;/tfoot&gt;</code></td>
+        <td>
+          <table border="1">
+            <tfoot>
+              <tr><td>Total</td><td>$40</td></tr>
+            </tfoot>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;tr&gt;&lt;td&gt;Dato&lt;/td&gt;&lt;/tr&gt;</code></td>
+        <td>
+          <table border="1">
+            <tr><td>Fila con celda</td></tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;td&gt;23.5&lt;/td&gt;</code></td>
+        <td>
+          <table border="1">
+            <tr><td>23.5</td></tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;th scope="col"&gt;Nombre&lt;/th&gt;</code></td>
+        <td>
+          <table border="1">
+            <tr><th scope="col">Nombre</th><th>Edad</th></tr>
+            <tr><td>Ana</td><td>25</td></tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;colgroup span="2"&gt;&lt;/colgroup&gt;</code></td>
+        <td>
+          <table border="1">
+            <colgroup span="2"></colgroup>
+            <tr><th>Col1</th><th>Col2</th></tr>
+            <tr><td>A</td><td>B</td></tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;col span="1" style="background:#eee"&gt;</code></td>
+        <td>
+          <table border="1">
+            <colgroup>
+              <col span="1" style="background:#eee;">
+              <col span="1">
+            </colgroup>
+            <tr><th>Col1</th><th>Col2</th></tr>
+            <tr><td>A</td><td>B</td></tr>
+          </table>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    La división entre <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, y <code>&lt;tfoot&gt;</code> otorga mayor semántica y densidad estructural, fundamental para la interpretación por parte de lectores de pantalla y motores de renderización. 
+    El uso de <code>&lt;colgroup&gt;</code> y <code>&lt;col&gt;</code> facilita estilizar columnas de forma masiva.
+  </p>
+</div>
+
+  <footer>
+    <nav>
+      |
+      <a href="7.html">Anterior</a>|
+      <a href="8.html">Inicio</a>|
+      <a href="9.html">Siguiente</a>|
+    </nav>
+    <p>© 2025 Manual HTML - Alejandro</p>
+  </footer>
+</body>
+</html>

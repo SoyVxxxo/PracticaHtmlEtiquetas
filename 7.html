@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7. Formularios e Interacción del Usuario</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Formularios e Interacción del Usuario</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="1.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html" class="active">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+  <h2>7. Etiquetas de Formularios e Interacción del Usuario</h2>
+  <p>
+    HTML provee un robusto conjunto de etiquetas para crear formularios que recolectan información del usuario, abarcando desde inputs sencillos hasta controles ricos y de validación.
+  </p>
+
+  <h3>7.1 Estructura Fundamental del Formulario</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;form action="/enviar" method="post"&gt;&lt;/form&gt;</code></td>
+        <td>
+          <form action="#" method="post">
+            <input type="text" placeholder="Ejemplo dentro de form">
+          </form>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;fieldset&gt;&lt;legend&gt;Datos&lt;/legend&gt;...&lt;/fieldset&gt;</code></td>
+        <td>
+          <fieldset>
+            <legend>Información personal</legend>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre">
+          </fieldset>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;label for="email"&gt;Correo:&lt;/label&gt;</code></td>
+        <td>
+          <label for="email">Correo:</label>
+          <input type="email" id="email" required>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;input type="email" name="correo" required&gt;</code></td>
+        <td><input type="email" name="correo" placeholder="ejemplo@correo.com" required></td>
+      </tr>
+      <tr>
+        <td><code>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</code></td>
+        <td><button type="submit">Enviar</button></td>
+      </tr>
+      <tr>
+        <td><code>&lt;select name="pais"&gt;...&lt;/select&gt;</code></td>
+        <td>
+          <select name="pais">
+            <optgroup label="Europa">
+              <option value="es">España</option>
+              <option value="fr">Francia</option>
+            </optgroup>
+            <optgroup label="América">
+              <option value="ve">Venezuela</option>
+              <option value="mx">México</option>
+            </optgroup>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;textarea name="comentario"&gt;&lt;/textarea&gt;</code></td>
+        <td><textarea name="comentario" rows="3" cols="30" placeholder="Escribe tu comentario..."></textarea></td>
+      </tr>
+      <tr>
+        <td><code>&lt;output id="total"&gt;&lt;/output&gt;</code></td>
+        <td>
+          <form oninput="resultado.value=parseInt(a.value)+parseInt(b.value)">
+            <input type="number" id="a" value="5"> +
+            <input type="number" id="b" value="10"> =
+            <output name="resultado" for="a b"></output>
+          </form>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;datalist id="nombres"&gt;&lt;option ...&gt;&lt;/datalist&gt;</code></td>
+        <td>
+          <input list="nombres" placeholder="Escribe un nombre">
+          <datalist id="nombres">
+            <option value="Alejandro">
+            <option value="María">
+            <option value="José">
+          </datalist>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;progress value="70" max="100"&gt;&lt;/progress&gt;</code></td>
+        <td><progress value="70" max="100"></progress></td>
+      </tr>
+      <tr>
+        <td><code>&lt;meter value="7" min="0" max="10"&gt;&lt;/meter&gt;</code></td>
+        <td><meter value="7" min="0" max="10"></meter></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    La correcta semantización y relacionamiento entre <code>&lt;label&gt;</code> e <code>&lt;input&gt;</code> mediante el atributo <code>for</code> mejora la accesibilidad. 
+    A su vez, <code>&lt;fieldset&gt;</code> y <code>&lt;legend&gt;</code> favorecen formularios extensos y organizados. 
+    Los campos de entrada (<code>&lt;input&gt;</code>) admiten decenas de tipos (text, email, date, number, etc.), cada uno con sus particularidades y atributos adicionales exclusivos.
+  </p>
+</div>
+
+  <footer>
+    <nav>
+      |
+      <a href="6.html">Anterior</a>|
+      <a href="7.html">Inicio</a>|
+      <a href="8.html">Siguiente</a>|
+    </nav>
+    <p>© 2025 Manual HTML - Alejandro</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3. Etiquetas Multimedia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Etiquetas Multimedia</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html" class="active">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ <div class="container">
+  <h2>3. Etiquetas Multimedia</h2>
+  <p>
+    HTML incorpora elementos multimedia para enriquecer la experiencia de usuario con imágenes, audio, video e incluso gráficos vectoriales, ampliando la interactividad y dinamismo de las páginas web.
+  </p>
+
+  <h3>3.1 Imágenes y Gráficos</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;img src="imagen.jpg" alt="Descripción"&gt;</code></td>
+        <td><img src="img/Chelsea.jpg" alt="Ejemplo de imagen"></td>
+      </tr>
+      <tr>
+        <td><code>&lt;figure&gt;&lt;img ...&gt;&lt;figcaption&gt;Descripción&lt;/figcaption&gt;&lt;/figure&gt;</code></td>
+        <td>
+          <figure>
+            <img src="img/Chelsea.jpg" alt="Ejemplo con pie de foto">
+            <figcaption>Chelsea</figcaption>
+          </figure>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;svg width="100" height="100"&gt;...&lt;/svg&gt;</code></td>
+        <td>
+          <svg width="100" height="100">
+            <circle cx="50" cy="50" r="40" stroke="blue" stroke-width="4" fill="lightblue" />
+          </svg>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    La etiqueta <code>&lt;img&gt;</code> es indispensable, pero debe acompañarse siempre del atributo <code>alt</code> para accesibilidad y SEO. 
+    <code>&lt;figure&gt;</code> y <code>&lt;figcaption&gt;</code> aportan estructura semántica a las imágenes y otros elementos visuales. 
+    <code>&lt;svg&gt;</code> se emplea tanto para íconos como gráficos interactivos escalables.
+  </p>
+
+  <h3>3.2 Audio y Video</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;audio src="audio.mp3" controls&gt;&lt;/audio&gt;</code></td>
+        <td><audio controls><source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg"></audio></td>
+      </tr>
+      <tr>
+        <td><code>&lt;video src="video.mp4" controls&gt;&lt;/video&gt;</code></td>
+        <td><video width="200" controls><source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"></video></td>
+      </tr>
+      <tr>
+        <td><code>&lt;track kind="subtitles" src="video/mp3.mpeg" srclang="es" label="Español"&gt;</code></td>
+        <td><small>Ejemplo de subtítulos (requiere archivo .vtt)</small></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    El uso de <code>&lt;audio&gt;</code> y <code>&lt;video&gt;</code> permite reproducir elementos multimedia de manera nativa. 
+    <code>&lt;source&gt;</code> facilita soportar múltiples formatos y <code>&lt;track&gt;</code> introduce subtítulos y descripciones, esenciales para la accesibilidad.
+  </p>
+
+  <h3>3.3 Otros Elementos Multimedia</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;canvas id="miLienzo" width="200" height="200"&gt;&lt;/canvas&gt;</code></td>
+        <td><canvas id="miLienzo" width="200" height="100" style="border:1px solid #ccc;"></canvas></td>
+      </tr>
+      <tr>
+        <td><code>&lt;map name="mapa"&gt;&lt;area ...&gt;&lt;/map&gt;</code></td>
+        <td>
+          <img src="https://via.placeholder.com/200" usemap="#mapa" alt="Mapa ejemplo">
+          <map name="mapa">
+            <area shape="rect" coords="34,44,100,100" href="https://ejemplo.com" alt="Zona clicable">
+          </map>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;embed src="archivo.pdf" type="application/pdf"&gt;</code></td>
+        <td><small>Ejemplo de PDF incrustado (requiere archivo real)</small></td>
+      </tr>
+      <tr>
+        <td><code>&lt;object data="archivo.swf" type="application/x-shockwave-flash"&gt;&lt;/object&gt;</code></td>
+        <td><small>Ejemplo de objeto externo (formato obsoleto)</small></td>
+      </tr>
+      <tr>
+        <td><code>&lt;param name="autoplay" value="true"&gt;</code></td>
+        <td><small>Ejemplo de parámetro para objetos multimedia</small></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    <code>&lt;canvas&gt;</code> es vital para aplicaciones web interactivas y juegos en navegador. 
+    Los mapas de imagen (<code>&lt;map&gt;</code> y <code>&lt;area&gt;</code>) ofrecen zonas clicables sobre imágenes. 
+    <code>&lt;embed&gt;</code>, <code>&lt;object&gt;</code> y <code>&lt;param&gt;</code> permiten integrar archivos de múltiples tipos, aunque algunos formatos antiguos pierden relevancia ante estándares más recientes.
+  </p>
+</div>
+
+
+  <footer>
+    <nav>
+      |
+      <a href="2.html">Anterior</a>|
+      <a href="3.html">Inicio</a>|
+      <a href="4.html">Siguiente</a>|
+    </nav>
+    <p>© 2025 Manual HTML - Alejandro</p>
+  </footer>
+</body>
+</html>

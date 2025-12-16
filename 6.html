@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6. Contenedores y Estructuración Semántica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Contenedores y Estructuración Semántica</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html" class="active">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ <div class="container">
+  <h2>6. Etiquetas de Contenedores y Estructuración Semántica</h2>
+  <p>
+    Con la llegada de HTML5 se incorporaron numerosas etiquetas semánticas para dividir el contenido en zonas reconocibles y facilitar el desarrollo estructurado y accesible.
+  </p>
+
+  <h3>6.1 Contenedores Genéricos</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;div class="seccion"&gt;...&lt;/div&gt;</code></td>
+        <td>
+          <div class="seccion" style="border:1px solid #ccc; padding:8px;">
+            Bloque dentro de un &lt;div&gt;
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;span class="palabra"&gt;Texto&lt;/span&gt;</code></td>
+        <td>
+          Ejemplo con <span style="color:blue; font-weight:bold;">span destacado</span> dentro de un párrafo.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    <code>&lt;div&gt;</code> es útil para agrupar grandes bloques. 
+    <code>&lt;span&gt;</code>, siendo en línea, permite aplicar estilos o captar eventos a fragmentos concretos de texto. 
+    Ejemplos clásicos incluyen paneles, columnas, tarjetas, etc.
+  </p>
+
+  <h3>6.2 Seccionamiento Semántico</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Etiqueta</th>
+        <th>Visualización</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>&lt;main&gt;Contenido&lt;/main&gt;</code></td>
+        <td>
+          <main style="border:1px solid #034694; padding:8px;">
+            Contenido principal de la página
+          </main>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;section&gt;&lt;h2&gt;Blog&lt;/h2&gt;...&lt;/section&gt;</code></td>
+        <td>
+          <section style="border:1px dashed #001489; padding:8px;">
+            <h2>Blog</h2>
+            <p>Entrada de ejemplo dentro de una sección.</p>
+          </section>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;article&gt;&lt;h3&gt;Noticia&lt;/h3&gt;...&lt;/article&gt;</code></td>
+        <td>
+          <article style="border:1px solid #CBB677; padding:8px;">
+            <h3>Noticia</h3>
+            <p>Este es un artículo independiente.</p>
+          </article>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;header&gt;&lt;h1&gt;Título&lt;/h1&gt;&lt;/header&gt;</code></td>
+        <td>
+          <header style="background:#034694; color:white; padding:8px;">
+            <h1>Título de la sección</h1>
+          </header>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;footer&gt;Derechos reservados&lt;/footer&gt;</code></td>
+        <td>
+          <footer style="background:#001489; color:white; padding:8px;">
+            Derechos reservados © 2025
+          </footer>
+        </td>
+      </tr>
+      <tr>
+        <td><code>&lt;aside&gt;Publicidad&lt;/aside&gt;</code></td>
+        <td>
+          <aside style="border:1px dotted #ccc; padding:8px;">
+            Contenido complementario (ejemplo: publicidad)
+          </aside>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    Estas etiquetas otorgan estructura lógica y favorecen la navegación interna, el SEO y la accesibilidad. 
+    <code>&lt;main&gt;</code> suele ser único por documento y alberga el contenido más importante.
+  </p>
+</div>
+
+  <footer>
+    <nav>
+      |
+      <a href="5.html">Anterior</a>|
+      <a href="6.html">Inicio</a>|
+      <a href="7.html">Siguiente</a>|
+    </nav>
+    <p>© 2025 Manual HTML - Alejandro</p>
+  </footer>
+</body>
+</html>

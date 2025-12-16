@@ -1,0 +1,292 @@
+:root {
+  --accent: #034694;    /* Azul Chelsea */
+  --accent-2: #001489;  /* Azul oscuro Chelsea */
+  --gold: #CBB677;      /* Dorado suave */
+  --bg: #f4f6f9;        /* Fondo claro relajante */
+  --text: #1f2937;      /* Texto gris oscuro */
+  --text-soft: #374151; /* Texto secundario */
+  --white: #ffffff;
+  --shadow: rgba(0,0,0,0.08);
+}
+
+/* ====== Reset y base ====== */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ====== Tipografía global ====== */
+h1, h2, h3, h4, h5, h6 {
+  margin: 0.5rem 0 0.25rem;
+  line-height: 1.25;
+}
+p {
+  margin: 0.75rem 0;
+  color: var(--text-soft);
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+a:focus,
+button:focus {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* ====== Header con navegación ====== */
+header {
+  padding: 1rem;
+  text-align: center;
+  color: var(--white);
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+header h1 {
+  margin: 0.25rem 0;
+  font-size: 2.2rem;
+  color: var(--white); /* título destacado en blanco */
+}
+
+nav.toc ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  justify-content: center;
+}
+nav.toc a {
+  color: #fff;
+  text-decoration: none;
+  background: rgba(255,255,255,0.12);
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+nav.toc a:hover {
+  background: rgba(255,255,255,0.22);
+}
+nav.toc a:active {
+  transform: scale(0.98);
+}
+
+/* ====== Botones TOC estilo Chelsea ====== */
+.toc a {
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 2px;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  border-radius: 4px;
+  transition: transform 0.2s, background 0.3s;
+}
+.toc a:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #0456b3, #0020a0);
+}
+.toc a.active {
+  background: var(--gold);       /* resalta en dorado */
+  color: #000;                   /* texto negro para contraste */
+  font-weight: bold;
+  box-shadow: 0 0 8px rgba(203,182,119,0.8); /* brillo suave */
+}
+
+/* ====== Contenedor principal ====== */
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px var(--shadow);
+}
+
+/* ====== Encabezados internos ====== */
+h2 {
+  font-size: 1.8rem;
+  color: var(--accent);
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+h3 {
+  font-size: 1.4rem;
+  color: var(--accent-2);
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+h4, h5, h6 {
+  color: var(--text);
+  margin-top: 1rem;
+}
+
+/* ====== Tablas ====== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.95rem;
+  background-color: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+thead {
+  background-color: var(--accent);
+  color: var(--white);
+}
+th, td {
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+}
+tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+tbody tr:hover {
+  background-color: #f3f4f6;
+}
+
+/* ====== Imágenes y figuras ====== */
+figure {
+  margin: 1rem 0;
+  text-align: center;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+figcaption {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+/* ====== Código ====== */
+code {
+  background: #f3f4f6;
+  color: var(--accent);
+  padding: 0.15rem 0.35rem;
+  border-radius: 6px;
+  font-family: Consolas, Menlo, Monaco, monospace;
+}
+pre {
+  background: #111218;
+  color: #eaeaf1;
+  padding: 1rem;
+  border-radius: 10px;
+  overflow-x: auto;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+/* ====== Bloques destacados ====== */
+.tip {
+  background: #e0f2fe;
+  border-left: 6px solid var(--accent);
+  padding: 12px 14px;
+  margin: 1rem 0;
+  border-radius: 6px;
+}
+.note {
+  background: #fef3c7;
+  border-left: 6px solid var(--gold);
+  padding: 12px 14px;
+  margin: 1rem 0;
+  border-radius: 6px;
+}
+.warning {
+  background: #fee2e2;
+  border-left: 6px solid #dc2626;
+  padding: 12px 14px;
+  margin: 1rem 0;
+  border-radius: 6px;
+}
+
+/* ====== Footer ====== */
+footer {
+  background: linear-gradient(90deg, var(--accent-2), var(--accent));
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+footer nav {
+  margin-bottom: 0.5rem;
+}
+footer a {
+  color: var(--gold); /* Dorado para enlaces */
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: 500;
+}
+footer a:hover {
+  color: #ffffff; /* Blanco al pasar el cursor */
+  text-decoration: underline;
+}
+footer p {
+  color: var(--gold); /* Texto © en dorado */
+}
+
+/* ====== Utilidades ====== */
+hr {
+  border: none;
+  height: 1px;
+  background: #e5e7eb;
+  margin: 1.5rem 0;
+}
+.block {
+  display: block !important;
+}
+.hidden {
+  display: none !important;
+}
+
+/* ====== Responsivo ====== */
+@media (max-width: 720px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+  .container {
+    margin: 1rem auto;
+    padding: 1.25rem;
+  }
+  table th, table td {
+    padding: 10px;
+  }
+  nav.toc ul {
+    gap: 0.5rem;
+  }
+  nav.toc a {
+    padding: 0.35rem 0.65rem;
+  }
+}
+
+/* ====== Estados de enfoque mejorados ====== */
+nav.toc a:focus,
+footer a:focus,
+.container a:focus {
+  box-shadow: 0 0 0 3px rgba(203,182,119,0.35);
+  border-radius: 8px;
+}
